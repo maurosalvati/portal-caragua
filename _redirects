@@ -1,0 +1,6 @@
+# Raiz → cidade de lançamento em português (o JS da raiz troca para es/en pelo idioma do navegador)
+/pt   /pt/   301
+/es   /es/   301
+/en   /en/   301
+# URLs .html antigas → forma limpa com barra final
+/*/index.html  /:splat/  301

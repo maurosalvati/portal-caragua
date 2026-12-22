@@ -1,0 +1,22 @@
+# http→https e sem-www→www: ativar no painel do Cloudflare (Always Use HTTPS + regra de redirecionamento).
+# Cabeçalhos para Cloudflare Pages / Netlify (equivalente ao .htaccess)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(self), camera=(), microphone=()
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/og/*
+  Cache-Control: public, max-age=2592000
+/*.png
+  Cache-Control: public, max-age=2592000
+/styles.css
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/app.js
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/sw.js
+  Cache-Control: no-cache
+/*/index.json
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400

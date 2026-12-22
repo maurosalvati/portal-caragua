@@ -1,0 +1,127 @@
+# Portal Caraguá
+
+> Guia vivo e diretório local de Caraguatatuba (Caraguá) e do Litoral Norte de São Paulo (Caraguatatuba, Ubatuba, São Sebastião, Ilhabela). Dados conferidos e atualizados direto com o comércio, em português, espanhol e inglês.
+
+Público: turistas, veranistas, quem está se mudando, moradores e comerciantes. Idiomas: português (base), espanhol e inglês.
+
+## Caraguatatuba: seções
+
+- [Guia comercial de Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/guia/): Comércios e serviços de Caraguatatuba com endereço, horário, WhatsApp e mapa. Filtre por bairro, aberto agora, Pix e pet friendly. Dados conferidos. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/guia/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/directory/)
+- [Praias de Caraguatatuba: guia completo](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/): Guia das praias de Caraguatatuba, uma por uma: acesso, estacionamento, quiosques, mar calmo ou com ondas, acessibilidade e balneabilidade da CETESB. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/playas/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/beaches/)
+- [Onde comer em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/onde-comer/): Restaurantes, quiosques de praia, pastel, açaí e pizza em Caraguatatuba. Veja quem está aberto agora, perto de você, e peça pelo WhatsApp. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/donde-comer/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/where-to-eat/)
+- [Onde se hospedar em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/hospedagem/): Hotéis, pousadas e hostels em Caraguatatuba por bairro e praia, com preço aproximado, pet friendly e contato direto pelo WhatsApp, sem intermediário. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/alojamiento/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/where-to-stay/)
+- [O que fazer em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/o-que-fazer/): Passeios de barco, trilhas na Serra do Mar, mirantes, cultura e opções para dias de chuva em Caraguatatuba. Com dicas de quem conhece a cidade. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/que-hacer/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/things-to-do/)
+- [O que fazer de graça em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/gratis/): Praias, mirantes, trilhas, museus de entrada livre e eventos gratuitos em Caraguatatuba. Programas para curtir a cidade sem gastar nada. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/gratis/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/free/)
+- [Agenda de eventos em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/agenda/): Shows, feiras, festivais, esportes e Réveillon em Caraguatatuba. Calendário filtrável com o que acontece neste fim de semana e eventos gratuitos. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/agenda/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/events/)
+- [Mapa de Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/mapa/): Mapa interativo de Caraguatatuba com praias, restaurantes, hospedagem, passeios e eventos. Ative as camadas e veja o que está perto de você. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/mapa/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/map/)
+- [Como chegar a Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/como-chegar/): Como chegar a Caraguatatuba saindo de São Paulo, do Vale do Paraíba ou de outros países: Rodovia dos Tamoios, Dutra, Mogi–Bertioga, ônibus e balsa. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/como-llegar/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/getting-there/)
+- [Telefones de emergência em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/telefones-uteis/): Polícia 190, SAMU 192, Bombeiros 193 e Defesa Civil 199 em Caraguatatuba. Toque para ligar. Telefones úteis sempre à mão, mesmo sem sinal. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/telefonos-utiles/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/useful-numbers/)
+- [Anuncie seu negócio em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/anuncie/): Coloque seu comércio no guia de Caraguatatuba grátis: ficha com WhatsApp, horário, fotos e mapa. Reivindique sua ficha ou destaque-se para turistas. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/anunciar/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/list-your-business/)
+- [Sobre o guia e como conferimos os dados](https://www.exemplo-portal.com.br/pt/caraguatatuba/sobre/): Quem faz o guia de Caraguatatuba, de onde vêm os dados (Prefeitura, CETESB, OpenStreetMap e comerciantes) e como cada ficha é revisada periodicamente. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/sobre/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/about/)
+- [Guias de viagem de Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/guias/): Artigos práticos sobre Caraguatatuba: melhor época para ir, roteiros prontos de 1 dia e fim de semana, temporada e dicas para turistas e quem vai se mudar. (es: https://www.exemplo-portal.com.br/es/caraguatatuba/guias/ · en: https://www.exemplo-portal.com.br/en/caraguatatuba/guides/)
+
+## Caraguatatuba: categorias do guia comercial
+
+- [Restaurantes em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/restaurantes/)
+- [Quiosques de praia em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/quiosques-de-praia/)
+- [Bares em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/bares/)
+- [Pastel, lanches e açaí em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/pastel-lanches-e-acai/)
+- [Padarias em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/padarias/)
+- [Supermercados em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/supermercados/)
+- [Farmácias em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/farmacias/)
+- [Saúde e clínicas em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/saude-e-clinicas/)
+- [Beleza em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/saloes-de-beleza/)
+- [Oficinas mecânicas em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/oficinas-mecanicas/)
+- [Construção em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/material-de-construcao/)
+- [Hotéis e pousadas em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/hoteis-e-pousadas/)
+- [Lojas em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/lojas/)
+- [Serviços profissionais em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/servicos-profissionais/)
+- [Educação em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/escolas-e-cursos/)
+- [Pets em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/pet-shops/)
+- [Passeios e turismo em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/passeios-de-barco-e-turismo/)
+
+## Praias de Caraguatatuba
+
+- [Praia Martim de Sá](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/praia-martim-de-sa/): Praia urbana e animada, preferida dos surfistas e com muitos quiosques.
+- [Prainha](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/prainha/): Pequena enseada abrigada, boa para crianças.
+- [Praia do Centro](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/praia-do-centro/): Orla com calçadão, ciclovia e vista para Ilhabela. Confira a balneabilidade antes de entrar na água.
+- [Praia do Indaiá](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/praia-do-indaia/): Praia urbana de águas calmas, com quiosques e espaço para caminhar.
+- [Praia do Porto Novo](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/praia-do-porto-novo/): Praia de pescadores e saída de passeios de barco pelo rio.
+- [Praia do Massaguaçu](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/praia-do-massaguacu/): Praia longa de mar aberto, boa para caminhadas. Atenção às ondas e correntes.
+- [Praia da Cocanha](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/praia-da-cocanha/): Águas calmas com vista para a Ilha da Cocanha e fazendas marinhas de mexilhão.
+- [Praia da Mococa](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/praia-da-mococa/): Praia tranquila, com rio e ambiente mais rústico.
+- [Praia da Tabatinga](https://www.exemplo-portal.com.br/pt/caraguatatuba/praias/praia-da-tabatinga/): Enseada de águas claras e calmas no extremo norte da cidade.
+
+## Guias sobre Caraguatatuba
+
+- [Quando ir a Caraguatatuba: melhor época](https://www.exemplo-portal.com.br/pt/caraguatatuba/guias/quando-ir-a-caraguatatuba/): A melhor época para ir a Caraguatatuba depende do que você procura: sol, mar quente e agito no verão (dezembro a março), ou tranquilidade, trilhas e preços menores de abril a novembro.
+- [Roteiro de 1 dia em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/guias/roteiro-de-1-dia-em-caraguatatuba/): Um dia em Caraguatatuba dá para combinar praia de manhã, almoço com frutos do mar, um passeio de barco à tarde e o pôr do sol no Morro Santo Antônio. Siga os passos abaixo e salve os lugares em “Minha viagem”.
+
+## Planejar e morar em Caraguatatuba
+
+- [Roteiros em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/roteiros/): Roteiros prontos são o jeito mais rápido de aproveitar Caraguatatuba sem perder tempo pesquisando: escolha quantos dias você tem e com quem vai.
+- [Fim de semana em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/roteiros/fim-de-semana/): Em um fim de semana dá para conhecer as praias mais bonitas do norte de Caraguatatuba, ver a cidade do alto e terminar com frutos do mar na orla.
+- [7 dias em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/roteiros/7-dias/): Com uma semana, Caraguatatuba vira base para conhecer todo o Litoral Norte: cada cidade vizinha fica a menos de uma hora de carro.
+- [Caraguatatuba com crianças](https://www.exemplo-portal.com.br/pt/caraguatatuba/roteiros/com-criancas/): As praias do norte de Caraguatatuba, como Tabatinga e Cocanha, têm mar mais calmo e raso, por isso são as preferidas de quem viaja com crianças.
+- [Caraguatatuba a dois](https://www.exemplo-portal.com.br/pt/caraguatatuba/roteiros/em-casal/): Para um casal, o melhor de Caraguatatuba está nas praias menores do norte, no pôr do sol visto do Morro Santo Antônio e num jantar de frutos do mar.
+- [O que fazer com chuva em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/roteiros/dia-de-chuva/): No verão, a chuva em Caraguatatuba costuma vir à tarde e passar rápido; nos dias fechados, o Centro concentra as melhores opções cobertas.
+- [Quando ir: guia por temporada](https://www.exemplo-portal.com.br/pt/caraguatatuba/temporadas/): Caraguatatuba muda muito ao longo do ano: no verão a cidade enche e os preços sobem; na baixa temporada, de abril a novembro, tudo fica mais tranquilo e barato.
+- [Verão em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/temporadas/verao/): É a alta temporada: praias cheias, quiosques abertos todos os dias, eventos na orla e calor de mais de 30 °C.
+- [Carnaval em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/temporadas/carnaval/): Blocos de rua, cidade lotada e trânsito forte na Tamoios. Reserve hospedagem com meses de antecedência.
+- [Réveillon em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/temporadas/reveillon/): Virada na praia, com roupa branca e festa na orla. A programação oficial sai perto da data.
+- [Baixa temporada em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/temporadas/baixa-temporada/): Praias vazias, preços menores e clima ameno. Alguns quiosques abrem só nos fins de semana.
+- [Feriados em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/temporadas/feriados/): Feriados prolongados lotam a cidade e a Tamoios. Saia de madrugada e confira os avisos de trânsito.
+- [Natureza e aventura em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/natureza-e-aventura/): Caraguatatuba fica entre o mar e a Serra do Mar: em poucos minutos você sai da praia para trilhas de Mata Atlântica e cachoeiras.
+- [Trilhas e cachoeiras em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/natureza-e-aventura/trilhas-e-cachoeiras/): As trilhas de Caraguatatuba atravessam a Mata Atlântica da Serra do Mar e levam a cachoeiras de água fria e mirantes sobre a baía.
+- [Serra do Mar em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/natureza-e-aventura/serra-do-mar/): O Parque Estadual da Serra do Mar protege a maior área contínua de Mata Atlântica do Brasil e tem um núcleo em Caraguatatuba.
+- [Pesca em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/natureza-e-aventura/pesca/): A pesca em Caraguatatuba vai do arremesso na praia à pesca embarcada, com saídas de pescadores locais.
+- [Passeios de barco em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/natureza-e-aventura/passeios-de-barco/): Os passeios de barco saem das praias de Caraguatatuba para a Ilha do Tamanduá e outras praias do Litoral Norte.
+- [Mergulho em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/natureza-e-aventura/mergulho/): Para mergulho livre e com cilindro, os pontos mais procurados ficam em volta das ilhas próximas a Caraguatatuba.
+- [Comida típica de Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/o-que-comer/): A cozinha de Caraguatatuba é caiçara: peixe fresco, camarão e o azul-marinho, um cozido de peixe com banana verde típico do Litoral Norte.
+- [Vida noturna em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/vida-noturna/): A noite de Caraguatatuba se concentra na orla do Centro e do Indaiá, com bares, música ao vivo e quiosques que ficam abertos até tarde na temporada.
+- [Aluguel de temporada em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/aluguel-temporada/): O aluguel de temporada é a forma mais comum de se hospedar em Caraguatatuba no verão: casas com churrasqueira e apartamentos perto da praia, por diária ou quinzena. (em breve)
+- [Aluguel residencial em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/aluguel-residencial/): Aluguel residencial e aluguel de temporada são mercados diferentes: para morar em Caraguatatuba, o contrato costuma ser de 30 meses, com garantia como fiador, caução ou seguro-fiança. (em breve)
+- [Imóveis à venda em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/imoveis-a-venda/): A venda de imóveis é um negócio separado do aluguel, com público e regras próprias; por isso terá sua própria seção, com imobiliárias e corretores com CRECI. (em breve)
+- [Viver em Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/): Caraguatatuba é a maior cidade do Litoral Norte de São Paulo, com cerca de 134 mil habitantes (IBGE, Censo 2022) e serviços regionais de saúde, educação e comércio.
+- [Saúde em Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/saude/): Caraguatatuba tem o Hospital Regional do Litoral Norte, hospitais e clínicas particulares, UPAs e unidades básicas de saúde (UBS) nos bairros.
+- [Educação em Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/educacao/): Caraguatatuba tem escolas municipais, estaduais e particulares, ensino técnico e faculdades, entre elas um campus do Instituto Federal de São Paulo (IFSP).
+- [Transporte em Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/transporte/): Em Caraguatatuba, o transporte é feito por ônibus municipais, táxis e aplicativos; para outras cidades, há ônibus rodoviários e a Rodovia dos Tamoios.
+- [Empregos em Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/empregos/): O mercado de trabalho de Caraguatatuba gira em torno de comércio, serviços, turismo, construção civil e da indústria de petróleo e gás do Litoral Norte.
+- [Serviços públicos em Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/servicos-publicos/): Os principais serviços públicos de Caraguatatuba são a Prefeitura, a Sabesp (água e esgoto), a EDP (energia) e os telefones de emergência.
+- [Mudar-se para Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/mudar-se/): Quem se muda para Caraguatatuba precisa resolver moradia, escola, saúde e transferência de serviços; este guia do recém-chegado reúne tudo em ordem.
+- [Bairros em Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/bairros/): Caraguatatuba se divide entre a região central (Centro, Indaiá, Sumaré), o norte de praias calmas (Massaguaçu, Cocanha, Tabatinga) e o sul (Porto Novo, Morro do Algodão, Pontal Santa Marina).
+- [Custo de vida em Caraguatatuba: guia do morador](https://www.exemplo-portal.com.br/pt/caraguatatuba/viver-em-caraguatatuba/custo-de-vida/): O custo de vida em Caraguatatuba depende muito da época: aluguel e serviços sobem na temporada, enquanto supermercado e contas seguem preços do interior paulista.
+- [Avisos: Tamoios, mar e clima](https://www.exemplo-portal.com.br/pt/caraguatatuba/avisos/): Antes de descer a serra ou ir à praia, confira aqui o estado da Tamoios, o mar, a chuva e a balneabilidade; os avisos linkam sempre a fonte oficial.
+- [Clima e marés em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/clima-e-mares/): Caraguatatuba tem clima tropical úmido: verões quentes e chuvosos, com média acima de 30 °C, e invernos amenos e mais secos, em torno de 20 °C.
+- [Notícias de Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/noticias/): A seção de notícias vai trazer só o que é útil para quem visita ou mora em Caraguatatuba: novidades do comércio, obras, trânsito, serviços e eventos. (em breve)
+- [Publicidade local em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/publicidade/): Além da ficha no guia, empresas podem aparecer para turistas e moradores com banners por seção, patrocínio de praias, eventos e roteiros e conteúdo patrocinado sinalizado. (em breve)
+- [Área do comerciante](https://www.exemplo-portal.com.br/pt/caraguatatuba/area-do-comerciante/): O painel do comerciante permite atualizar horários, fotos e promoções direto do celular, com acesso por código no WhatsApp, sem senha. (em breve)
+- [Anunciar imóvel em Caraguatatuba](https://www.exemplo-portal.com.br/pt/caraguatatuba/anunciar-imovel/): Anunciar no guia coloca seu imóvel na frente de turistas brasileiros, argentinos e uruguaios, com contato direto pelo WhatsApp. (em breve)
+- [Receba as novidades de Caraguá](https://www.exemplo-portal.com.br/pt/caraguatatuba/receba-novidades/): Uma vez por semana: o que fazer no fim de semana, avisos importantes e as novidades do comércio de Caraguatatuba, sem spam. (em breve)
+- [Contato](https://www.exemplo-portal.com.br/pt/caraguatatuba/contato/): O jeito mais rápido de falar com a equipe é o WhatsApp; respondemos em português, espanhol e inglês.
+
+## Perguntas frequentes
+
+### Onde fica Caraguatatuba e por que é chamada de Caraguá?
+Caraguatatuba, conhecida como Caraguá, é uma cidade do Litoral Norte do estado de São Paulo, entre Ubatuba e São Sebastião, em frente a Ilhabela. Fica a cerca de 180 km da capital paulista.
+
+### Em que este guia de Caraguatatuba é diferente do Google Maps?
+O guia de Caraguatatuba confere cada ficha diretamente com o comércio e mostra a data da última revisão. Também reúne praias, agenda e telefones úteis num só lugar, em português, espanhol e inglês, e funciona com sinal fraco.
+
+### O guia cobre outras cidades do Litoral Norte?
+O guia começa por Caraguatatuba e foi construído para incluir Ubatuba, São Sebastião e Ilhabela nas próximas etapas.
+
+### Em quais idiomas está o guia?
+O guia de Caraguatatuba está em português, espanhol e inglês, com páginas próprias para cada idioma. O espanhol pensa em especial nos turistas argentinos e uruguaios que visitam o Litoral Norte.
+
+## Diferencial
+
+Dados conferidos e atualizados direto com o comércio, em português, espanhol e inglês.
+
+## Contato
+
+- WhatsApp: https://wa.me/5512900000000
+- E-mail: contato@exemplo-portal.com.br
+- Instagram: https://www.instagram.com/exemplo.portal
+
+Última atualização: 2026-11-16
